@@ -1,0 +1,1 @@
+AppWatcher retainedObjectCount=0 after 6 recreations and closing ActivityScenario. This covers only the tested scenario.

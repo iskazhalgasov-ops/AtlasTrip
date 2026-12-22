@@ -1,0 +1,109 @@
+--------- beginning of main
+12-22 10:57:19.765  7239  7298 D LeakCanary: LeakCanary is currently disabled: test class org.junit.Test was found in classpath.
+12-22 10:57:31.633  7239  7239 D LeakCanary: Watching instance of androidx.lifecycle.ReportFragment (androidx.lifecycle.ReportFragment received Fragment#onDestroy() callback) with key b8111758-af2f-4e33-9e2d-5f9686485001
+12-22 10:57:31.634  7239  7239 D LeakCanary: Watching instance of kz.atlastrip.MainActivity (kz.atlastrip.MainActivity received Activity#onDestroy() callback) with key edc5b954-addf-4d06-9a3d-3a98826a0bbb
+12-22 10:57:36.789  7239  7239 D LeakCanary: Watching instance of androidx.lifecycle.ReportFragment (androidx.lifecycle.ReportFragment received Fragment#onDestroy() callback) with key 4be141f4-4f3f-4ea9-a83d-58f2b6bd54c9
+12-22 10:57:36.789  7239  7239 D LeakCanary: Watching instance of kz.atlastrip.MainActivity (kz.atlastrip.MainActivity received Activity#onDestroy() callback) with key a1ce50dd-b284-4017-96d1-1ef6b8f4b98b
+12-22 10:57:37.565  7239  7239 D LeakCanary: Watching instance of androidx.lifecycle.ReportFragment (androidx.lifecycle.ReportFragment received Fragment#onDestroy() callback) with key 39dc7fba-6f38-4c13-af7a-1a7260aa1573
+12-22 10:57:37.565  7239  7239 D LeakCanary: Watching instance of kz.atlastrip.MainActivity (kz.atlastrip.MainActivity received Activity#onDestroy() callback) with key a87bf38b-e812-467d-b7e4-b7439b99a34b
+12-22 10:57:38.335  7239  7239 D LeakCanary: Watching instance of androidx.lifecycle.ReportFragment (androidx.lifecycle.ReportFragment received Fragment#onDestroy() callback) with key 965da670-172e-4a59-ab7a-6012e9cb79fd
+12-22 10:57:38.336  7239  7239 D LeakCanary: Watching instance of kz.atlastrip.MainActivity (kz.atlastrip.MainActivity received Activity#onDestroy() callback) with key c9fecddb-2753-4c8b-9f33-7c73b18a9ef1
+12-22 10:57:39.076  7239  7239 D LeakCanary: Watching instance of androidx.lifecycle.ReportFragment (androidx.lifecycle.ReportFragment received Fragment#onDestroy() callback) with key 9dd8b1d5-b27f-413f-8d97-9b809ddf8bcb
+12-22 10:57:39.077  7239  7239 D LeakCanary: Watching instance of kz.atlastrip.MainActivity (kz.atlastrip.MainActivity received Activity#onDestroy() callback) with key 109692cc-d0e5-4d55-9a94-fa5595c83fdd
+12-22 10:57:39.806  7239  7239 D LeakCanary: Watching instance of androidx.lifecycle.ReportFragment (androidx.lifecycle.ReportFragment received Fragment#onDestroy() callback) with key 1fa38c3d-653f-44da-a28a-550d3b22a3cb
+12-22 10:57:39.806  7239  7239 D LeakCanary: Watching instance of kz.atlastrip.MainActivity (kz.atlastrip.MainActivity received Activity#onDestroy() callback) with key 67793f28-76da-4c17-bf43-9cc7aecc9353
+12-22 10:57:41.802  7239  7298 D LeakCanary: LeakCanary is currently disabled: test class org.junit.Test was found in classpath.
+12-22 10:57:42.388  7239  7239 D LeakCanary: Watching instance of androidx.lifecycle.ReportFragment (androidx.lifecycle.ReportFragment received Fragment#onDestroy() callback) with key 04cf75e7-8272-49ba-98f0-46e2f521d51a
+12-22 10:57:42.388  7239  7239 D LeakCanary: Watching instance of kz.atlastrip.MainActivity (kz.atlastrip.MainActivity received Activity#onDestroy() callback) with key b33a19b9-081b-4c0e-9130-68825030b68a
+12-22 10:57:46.861  7239  7298 D LeakCanary: LeakCanary is currently disabled: test class org.junit.Test was found in classpath.
+12-22 10:57:47.393  7239  7298 D LeakCanary: LeakCanary is currently disabled: test class org.junit.Test was found in classpath.
+12-22 10:58:33.794  7996  8035 D LeakCanary: LeakCanary is currently disabled: test class org.junit.Test was found in classpath.
+12-22 10:58:55.717  7996  7996 D LeakCanary: Watching instance of androidx.lifecycle.ReportFragment (androidx.lifecycle.ReportFragment received Fragment#onDestroy() callback) with key dea3e738-bfeb-4b09-8aff-dd2169645d56
+12-22 10:58:55.717  7996  7996 D LeakCanary: Watching instance of kz.atlastrip.MainActivity (kz.atlastrip.MainActivity received Activity#onDestroy() callback) with key 4bd0ce17-65b7-4955-bc73-7c826911dfd4
+12-22 10:59:00.370  7996  7996 D LeakCanary: Watching instance of androidx.lifecycle.ReportFragment (androidx.lifecycle.ReportFragment received Fragment#onDestroy() callback) with key b56e2523-dbe5-4b6c-8541-6f4539ecbe2c
+12-22 10:59:00.370  7996  7996 D LeakCanary: Watching instance of kz.atlastrip.MainActivity (kz.atlastrip.MainActivity received Activity#onDestroy() callback) with key 21109ef6-be68-4595-8062-74c66d095f0f
+12-22 10:59:01.272  7996  7996 D LeakCanary: Watching instance of androidx.lifecycle.ReportFragment (androidx.lifecycle.ReportFragment received Fragment#onDestroy() callback) with key 93a3b117-101e-4df9-8e57-da42c6da1e3a
+12-22 10:59:01.272  7996  7996 D LeakCanary: Watching instance of kz.atlastrip.MainActivity (kz.atlastrip.MainActivity received Activity#onDestroy() callback) with key 0875b086-e998-4f1c-91ba-ba55202ae2d0
+12-22 10:59:02.027  7996  7996 D LeakCanary: Watching instance of androidx.lifecycle.ReportFragment (androidx.lifecycle.ReportFragment received Fragment#onDestroy() callback) with key 787504f4-ec08-44dc-8fd0-348aee1710ef
+12-22 10:59:02.027  7996  7996 D LeakCanary: Watching instance of kz.atlastrip.MainActivity (kz.atlastrip.MainActivity received Activity#onDestroy() callback) with key ec07da24-caf6-4ebb-9125-d817e34b66d5
+12-22 10:59:02.774  7996  7996 D LeakCanary: Watching instance of androidx.lifecycle.ReportFragment (androidx.lifecycle.ReportFragment received Fragment#onDestroy() callback) with key 094cfab2-fc64-4869-b36f-c06560f4485a
+12-22 10:59:02.774  7996  7996 D LeakCanary: Watching instance of kz.atlastrip.MainActivity (kz.atlastrip.MainActivity received Activity#onDestroy() callback) with key e40637dc-5b1e-4b44-9380-ab096145e9af
+12-22 10:59:03.520  7996  7996 D LeakCanary: Watching instance of androidx.lifecycle.ReportFragment (androidx.lifecycle.ReportFragment received Fragment#onDestroy() callback) with key 7bb40cee-afb7-4597-9648-1d09e55c1f42
+12-22 10:59:03.520  7996  7996 D LeakCanary: Watching instance of kz.atlastrip.MainActivity (kz.atlastrip.MainActivity received Activity#onDestroy() callback) with key d12d47e3-da39-42e2-929d-86e11914e12f
+12-22 10:59:05.201  7996  7996 D LeakCanary: Watching instance of androidx.lifecycle.ReportFragment (androidx.lifecycle.ReportFragment received Fragment#onDestroy() callback) with key a826d8c2-a0bc-4e02-9c0d-a660af54ef24
+12-22 10:59:05.201  7996  7996 D LeakCanary: Watching instance of kz.atlastrip.MainActivity (kz.atlastrip.MainActivity received Activity#onDestroy() callback) with key 6dd36763-64b8-4d10-a591-ab6b1c9ee229
+12-22 10:59:10.073  7996  8035 D LeakCanary: LeakCanary is currently disabled: test class org.junit.Test was found in classpath.
+12-22 10:59:10.205  7996  8035 D LeakCanary: LeakCanary is currently disabled: test class org.junit.Test was found in classpath.
+12-22 10:59:30.024  8256  8286 D LeakCanary: LeakCanary is running and ready to detect memory leaks.
+12-22 11:00:15.382  8256  8286 D LeakCanary: Dumping the heap because user requested it
+12-22 11:00:15.888  8256  8286 D LeakCanary: Not showing notification: requesting missing POST_NOTIFICATIONS permission.
+12-22 11:00:17.996  8256  8286 D LeakCanary: Not showing notification: already requested missing POST_NOTIFICATIONS permission.
+12-22 11:00:18.040  8256  8609 D LeakCanary: Analysis in progress, 0% done, working on Parsing heap dump
+12-22 11:00:18.041  8256  8609 D LeakCanary: Not showing notification: already requested missing POST_NOTIFICATIONS permission.
+12-22 11:00:18.241  8256  8256 D LeakCanary: Watching instance of android.widget.FrameLayout (android.widget.FrameLayout received View#onDetachedFromWindow() callback) with key 35c12ae0-2820-4453-a2eb-af59efeffc19
+12-22 11:00:23.704  8256  8609 D LeakCanary: Analysis in progress, 10% done, working on Extracting metadata
+12-22 11:00:23.705  8256  8609 D LeakCanary: Not showing notification: already requested missing POST_NOTIFICATIONS permission.
+12-22 11:00:27.544  8256  8609 D LeakCanary: Analysis in progress, 20% done, working on Finding retained objects
+12-22 11:00:27.544  8256  8609 D LeakCanary: Not showing notification: already requested missing POST_NOTIFICATIONS permission.
+12-22 11:00:27.546  8256  8609 D LeakCanary: Analysis in progress, 30% done, working on Finding paths to retained objects
+12-22 11:00:27.546  8256  8609 D LeakCanary: Not showing notification: already requested missing POST_NOTIFICATIONS permission.
+12-22 11:00:37.278  8256  8609 D LeakCanary: Found 0 paths to retained objects
+12-22 11:00:37.278  8256  8609 D LeakCanary: Analysis in progress, 50% done, working on Inspecting objects
+12-22 11:00:37.278  8256  8609 D LeakCanary: Not showing notification: already requested missing POST_NOTIFICATIONS permission.
+12-22 11:00:37.278  8256  8609 D LeakCanary: Analysis in progress, 60% done, working on Computing native retained size
+12-22 11:00:37.278  8256  8609 D LeakCanary: Not showing notification: already requested missing POST_NOTIFICATIONS permission.
+12-22 11:00:37.278  8256  8609 D LeakCanary: Analysis in progress, 70% done, working on Computing retained size
+12-22 11:00:37.278  8256  8609 D LeakCanary: Not showing notification: already requested missing POST_NOTIFICATIONS permission.
+12-22 11:00:37.848  8256  8609 D LeakCanary: Analysis in progress, 80% done, working on Building leak traces
+12-22 11:00:37.849  8256  8609 D LeakCanary: Not showing notification: already requested missing POST_NOTIFICATIONS permission.
+12-22 11:00:37.854  8256  8609 D LeakCanary: Analysis in progress, 90% done, working on Reporting heap analysis
+12-22 11:00:37.855  8256  8609 D LeakCanary: Not showing notification: already requested missing POST_NOTIFICATIONS permission.
+12-22 11:00:37.908  8256  8609 D LeakCanary: ​
+12-22 11:00:37.908  8256  8609 D LeakCanary: ====================================
+12-22 11:00:37.908  8256  8609 D LeakCanary: HEAP ANALYSIS RESULT
+12-22 11:00:37.908  8256  8609 D LeakCanary: ====================================
+12-22 11:00:37.908  8256  8609 D LeakCanary: 0 APPLICATION LEAKS
+12-22 11:00:37.908  8256  8609 D LeakCanary: 
+12-22 11:00:37.908  8256  8609 D LeakCanary: References underlined with "~~~" are likely causes.
+12-22 11:00:37.908  8256  8609 D LeakCanary: Learn more at https://squ.re/leaks.
+12-22 11:00:37.908  8256  8609 D LeakCanary: ====================================
+12-22 11:00:37.908  8256  8609 D LeakCanary: 0 LIBRARY LEAKS
+12-22 11:00:37.908  8256  8609 D LeakCanary: 
+12-22 11:00:37.908  8256  8609 D LeakCanary: A Library Leak is a leak caused by a known bug in 3rd party code that you do not have control over.
+12-22 11:00:37.908  8256  8609 D LeakCanary: See https://square.github.io/leakcanary/fundamentals-how-leakcanary-works/#4-categorizing-leaks
+12-22 11:00:37.908  8256  8609 D LeakCanary: ====================================
+12-22 11:00:37.908  8256  8609 D LeakCanary: 0 UNREACHABLE OBJECTS
+12-22 11:00:37.908  8256  8609 D LeakCanary: 
+12-22 11:00:37.908  8256  8609 D LeakCanary: An unreachable object is still in memory but LeakCanary could not find a strong reference path
+12-22 11:00:37.908  8256  8609 D LeakCanary: from GC roots.
+12-22 11:00:37.908  8256  8609 D LeakCanary: ====================================
+12-22 11:00:37.908  8256  8609 D LeakCanary: METADATA
+12-22 11:00:37.908  8256  8609 D LeakCanary: 
+12-22 11:00:37.908  8256  8609 D LeakCanary: Please include this in bug reports and Stack Overflow questions.
+12-22 11:00:37.908  8256  8609 D LeakCanary: 
+12-22 11:00:37.908  8256  8609 D LeakCanary: Build.VERSION.SDK_INT: 37
+12-22 11:00:37.908  8256  8609 D LeakCanary: Build.MANUFACTURER: Google
+12-22 11:00:37.908  8256  8609 D LeakCanary: LeakCanary version: 2.14
+12-22 11:00:37.908  8256  8609 D LeakCanary: App process name: kz.atlastrip
+12-22 11:00:37.908  8256  8609 D LeakCanary: Class count: 21563
+12-22 11:00:37.908  8256  8609 D LeakCanary: Instance count: 193861
+12-22 11:00:37.908  8256  8609 D LeakCanary: Primitive array count: 124884
+12-22 11:00:37.908  8256  8609 D LeakCanary: Object array count: 22708
+12-22 11:00:37.908  8256  8609 D LeakCanary: Thread count: 22
+12-22 11:00:37.908  8256  8609 D LeakCanary: Heap total bytes: 20381490
+12-22 11:00:37.908  8256  8609 D LeakCanary: Bitmap count: 4
+12-22 11:00:37.908  8256  8609 D LeakCanary: Bitmap total bytes: 116972
+12-22 11:00:37.908  8256  8609 D LeakCanary: Large bitmap count: 0
+12-22 11:00:37.908  8256  8609 D LeakCanary: Large bitmap total bytes: 0
+12-22 11:00:37.908  8256  8609 D LeakCanary: Db 1: open /data/user/0/kz.atlastrip/databases/leaks.db
+12-22 11:00:37.908  8256  8609 D LeakCanary: Stats: LruCache[maxSize=3000,hits=63183,misses=138780,hitRate=31%]
+12-22 11:00:37.908  8256  8609 D LeakCanary: RandomAccess[bytes=6693249,reads=138780,travel=43690350396,range=25460604,size=33406750]
+12-22 11:00:37.908  8256  8609 D LeakCanary: Heap dump reason: user request
+12-22 11:00:37.908  8256  8609 D LeakCanary: Analysis duration: 15424 ms
+12-22 11:00:37.908  8256  8609 D LeakCanary: Heap dump file path: /storage/emulated/0/Download/leakcanary-kz.atlastrip/2026-12-22_11-00-15_395.hprof
+12-22 11:00:37.908  8256  8609 D LeakCanary: Heap dump timestamp: 1797937237852
+12-22 11:00:37.908  8256  8609 D LeakCanary: Heap dump duration: 2054 ms
+12-22 11:00:37.908  8256  8609 D LeakCanary: ====================================
+12-22 11:00:37.908  8256  8609 D LeakCanary: Not showing notification: already requested missing POST_NOTIFICATIONS permission.
+12-22 11:01:14.328  8256  8256 D LeakCanary: Watching instance of androidx.lifecycle.ReportFragment (androidx.lifecycle.ReportFragment received Fragment#onDestroy() callback) with key 6c4f9280-f86b-49eb-861f-16c0385a8cd3
+12-22 11:01:14.328  8256  8256 D LeakCanary: Watching instance of leakcanary.internal.RequestPermissionActivity (leakcanary.internal.RequestPermissionActivity received Activity#onDestroy() callback) with key 642c21c6-7eb1-4028-99f9-8613693afcfa

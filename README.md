@@ -2,6 +2,15 @@
 
 Astana International University. 1-тақырып: елдер анықтамалығы және туристік чек-парақ.
 
+## Дайын материалдар
+
+- [APK орнату файлы](https://github.com/iskazhalgasov-ops/AtlasTrip/blob/main/deliverables/AtlasTrip.apk)
+- [Жоба есебі — PDF](https://github.com/iskazhalgasov-ops/AtlasTrip/blob/main/deliverables/AtlasTrip_Esep.pdf) · [Word](https://github.com/iskazhalgasov-ops/AtlasTrip/blob/main/deliverables/AtlasTrip_Esep.docx)
+- [Үш адамға арналған қорғау нұсқаулығы — PDF](https://github.com/iskazhalgasov-ops/AtlasTrip/blob/main/deliverables/AtlasTrip_Qorgauga_daiyndyq.pdf) · [Word](https://github.com/iskazhalgasov-ops/AtlasTrip/blob/main/deliverables/AtlasTrip_Qorgauga_daiyndyq.docx)
+- [Тексеру дәлелдері](https://github.com/iskazhalgasov-ops/AtlasTrip/tree/main/verification)
+
+Қорғау нұсқаулығында әр қатысушының ашатын файлы, көрсететін әрекеті, код түсіндірмесі және ықтимал сұрақтары берілген.
+
 ## Мүмкіндіктер
 
 - 250 ел мен аумақтың кірістірілген анықтамалығы; қазақша ел атаулары.

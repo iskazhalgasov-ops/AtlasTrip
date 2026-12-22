@@ -17,6 +17,9 @@ class ApiHttpTest {
             assertEquals("Bearer sample",request.getHeader("Authorization"))
             assertEquals("/countries/v5",request.requestUrl!!.encodedPath)
             assertEquals("100",request.requestUrl!!.queryParameter("offset"))
+            assertEquals("100",request.requestUrl!!.queryParameter("limit"))
+            assertTrue(request.requestUrl!!.queryParameter("response_fields")!!.split(',').contains("uuid"))
+            assertNull(request.requestUrl!!.queryParameter("sort"))
         }
     }
     @Test fun http401BecomesReadableFailure()=runTest {

@@ -39,6 +39,9 @@
 
 - `DatabaseTest.upsertKeepsTripAndChecklistAndDeleteCascades`: сапарды қайталап қосу, Upsert кезінде белгі мен байланыстың сақталуы, сапар жойылғанда тармақтардың жойылуы.
 - `DatabaseTest.diskDatabaseSurvivesReopen`: дискідегі дерекқорды жауып қайта ашқанда сапар мен белгі қалады.
+- `DatabaseTest.deletingOneTripKeepsAnotherTripsChecklist`: бір сапарды жою екіншісінің тармақтарын өзгертпейді.
+- `DatabaseTest.concurrentSaveCreatesOnlyOneInitialChecklist`: 20 қатар сақтау бір сапар мен 5 тармақ береді.
+- `DatabaseTest.foreignKeysRejectOrphansWithoutChangingValidTrip`: сыртқы кілттер жетім жазбаларды қабылдамайды, жарамды сапар өзгермейді.
 - `AppFlowTest`: негізгі экран ағыны, Activity қайта құрылуы және интернетсіз тармақ қосу.
 - `CountryRepositoryTest.checklistRejectsEmptyAndOversizedText`: бос немесе 80 таңбадан ұзын мәтін қабылданбайды; шеткі бос орындар алынады.
 

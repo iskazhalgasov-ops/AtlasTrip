@@ -1,0 +1,37 @@
+{
+  "checked_at_utc": "2026-12-22T12:05:25.1573558Z",
+  "endpoint": "https://api.restcountries.com/countries/v5",
+  "status": "success",
+  "pages": [
+    {
+      "requested_offset": 0,
+      "received": 100,
+      "total": 254,
+      "count": 100,
+      "offset": 0,
+      "more": true
+    },
+    {
+      "requested_offset": 100,
+      "received": 100,
+      "total": 254,
+      "count": 100,
+      "offset": 100,
+      "more": true
+    },
+    {
+      "requested_offset": 200,
+      "received": 54,
+      "total": 254,
+      "count": 54,
+      "offset": 200,
+      "more": false
+    }
+  ],
+  "countries": 254,
+  "unique_ids": 254,
+  "without_iso": 4,
+  "contains_KAZ": true,
+  "contains_CAN": true,
+  "demo": false
+}

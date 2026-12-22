@@ -1,21 +1,31 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testsuite name="kz.atlastrip.CountryRepositoryTest" tests="15" skipped="0" failures="0" errors="0" timestamp="2026-12-22T11:07:32" hostname="DESKTOP-LQM4RDP" time="0.08">
+<testsuite name="kz.atlastrip.CountryRepositoryTest" tests="25" skipped="0" failures="0" errors="0" timestamp="2026-12-22T12:06:21" hostname="DESKTOP-LQM4RDP" time="0.077">
   <properties/>
-  <testcase name="failedSecondPageDoesNotPartiallyOverwrite" classname="kz.atlastrip.CountryRepositoryTest" time="0.021"/>
-  <testcase name="cancellationIsNotSwallowed" classname="kz.atlastrip.CountryRepositoryTest" time="0.005"/>
-  <testcase name="allPagesAreCommittedTogether" classname="kz.atlastrip.CountryRepositoryTest" time="0.007"/>
-  <testcase name="duplicatePagesRejected" classname="kz.atlastrip.CountryRepositoryTest" time="0.004"/>
-  <testcase name="offlinePreservesCache" classname="kz.atlastrip.CountryRepositoryTest" time="0.005"/>
-  <testcase name="parsesRealV5Envelope" classname="kz.atlastrip.CountryRepositoryTest" time="0.004"/>
-  <testcase name="emptyResponsePreservesCache" classname="kz.atlastrip.CountryRepositoryTest" time="0.005"/>
-  <testcase name="missingMetadataRejected" classname="kz.atlastrip.CountryRepositoryTest" time="0.005"/>
-  <testcase name="checklistRejectsEmptyAndOversizedText" classname="kz.atlastrip.CountryRepositoryTest" time="0.002"/>
-  <testcase name="seedOnlyUsedForEmptyDatabase" classname="kz.atlastrip.CountryRepositoryTest" time="0.005"/>
-  <testcase name="demoStopsAfterOnePageAndKeepsOtherCountries" classname="kz.atlastrip.CountryRepositoryTest" time="0.005"/>
+  <testcase name="wrongPageOffsetPreservesCache" classname="kz.atlastrip.CountryRepositoryTest" time="0.006"/>
+  <testcase name="failedSecondPageDoesNotPartiallyOverwrite" classname="kz.atlastrip.CountryRepositoryTest" time="0.01"/>
+  <testcase name="completeMetadataAcrossPagesAllowsOneWrite" classname="kz.atlastrip.CountryRepositoryTest" time="0.012"/>
+  <testcase name="cancellationIsNotSwallowed" classname="kz.atlastrip.CountryRepositoryTest" time="0.002"/>
+  <testcase name="allPagesAreCommittedTogether" classname="kz.atlastrip.CountryRepositoryTest" time="0.003"/>
+  <testcase name="duplicatePagesRejected" classname="kz.atlastrip.CountryRepositoryTest" time="0.002"/>
+  <testcase name="offlinePreservesCache" classname="kz.atlastrip.CountryRepositoryTest" time="0.002"/>
+  <testcase name="parsesRealV5Envelope" classname="kz.atlastrip.CountryRepositoryTest" time="0.002"/>
+  <testcase name="emptyResponsePreservesCache" classname="kz.atlastrip.CountryRepositoryTest" time="0.002"/>
+  <testcase name="missingMetadataRejected" classname="kz.atlastrip.CountryRepositoryTest" time="0.002"/>
+  <testcase name="checklistRejectsEmptyAndOversizedText" classname="kz.atlastrip.CountryRepositoryTest" time="0.001"/>
+  <testcase name="seedOnlyUsedForEmptyDatabase" classname="kz.atlastrip.CountryRepositoryTest" time="0.002"/>
+  <testcase name="demoStopsAfterOnePageAndKeepsOtherCountries" classname="kz.atlastrip.CountryRepositoryTest" time="0.002"/>
   <testcase name="mapperHandlesMissingOptionalFields" classname="kz.atlastrip.CountryRepositoryTest" time="0.001"/>
+  <testcase name="changingTotalAcrossPagesPreservesCache" classname="kz.atlastrip.CountryRepositoryTest" time="0.007"/>
+  <testcase name="inconsistentPageCountPreservesCache" classname="kz.atlastrip.CountryRepositoryTest" time="0.003"/>
+  <testcase name="prematureLastPageDoesNotClaimCompleteRefresh" classname="kz.atlastrip.CountryRepositoryTest" time="0.002"/>
+  <testcase name="nullOptionalEntriesUseReadableFallbacks" classname="kz.atlastrip.CountryRepositoryTest" time="0.001"/>
+  <testcase name="nullCountryRejectsResponseWithoutLosingCache" classname="kz.atlastrip.CountryRepositoryTest" time="0.003"/>
   <testcase name="searchSupportsKazakhEnglishAndCode" classname="kz.atlastrip.CountryRepositoryTest" time="0.001"/>
-  <testcase name="timeoutPreservesCache" classname="kz.atlastrip.CountryRepositoryTest" time="0.004"/>
-  <testcase name="invalidCountryRejectsWholeResponse" classname="kz.atlastrip.CountryRepositoryTest" time="0.004"/>
+  <testcase name="timeoutPreservesCache" classname="kz.atlastrip.CountryRepositoryTest" time="0.003"/>
+  <testcase name="isoCodeKeepsExistingTripIdentityWhenUuidIsPresent" classname="kz.atlastrip.CountryRepositoryTest" time="0.001"/>
+  <testcase name="invalidCountryRejectsWholeResponse" classname="kz.atlastrip.CountryRepositoryTest" time="0.002"/>
+  <testcase name="territoryWithoutIsoCodeUsesStableNamespacedId" classname="kz.atlastrip.CountryRepositoryTest" time="0.001"/>
+  <testcase name="demoOnSecondPageRejectsMixedCatalog" classname="kz.atlastrip.CountryRepositoryTest" time="0.002"/>
   <system-out><![CDATA[]]></system-out>
   <system-err><![CDATA[]]></system-err>
 </testsuite>

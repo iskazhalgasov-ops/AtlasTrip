@@ -5,7 +5,9 @@ Astana International University. 1-тақырып: елдер анықтамал
 ## Дайын материалдар
 
 - [Алдымен оқу](https://github.com/iskazhalgasov-ops/AtlasTrip/blob/main/deliverables/ALDYMEN_OQY.txt)
-- [Тимлид нұсқаулығы — PDF](https://github.com/iskazhalgasov-ops/AtlasTrip/blob/main/deliverables/AtlasTrip_Timlid_nusqaulygy.pdf) және [командаға дайын хабарламалар](https://github.com/iskazhalgasov-ops/AtlasTrip/blob/main/deliverables/Komandaga_habarlamalar.txt)
+- [Ортақ нұсқаулық](deliverables/Ortaq_nusqaulyq.pdf)
+- [Искандер](deliverables/Iskander_nusqaulyq.pdf), [Малика](deliverables/Malika_nusqaulyq.pdf), [Ділназ](deliverables/Dilnaz_nusqaulyq.pdf): жеке дайындық
+- [Командаға дайын хабарламалар](deliverables/Komandaga_habarlamalar.txt)
 - [APK орнату файлы](https://github.com/iskazhalgasov-ops/AtlasTrip/blob/main/deliverables/AtlasTrip.apk)
 - [Жоба есебі — PDF](https://github.com/iskazhalgasov-ops/AtlasTrip/blob/main/deliverables/AtlasTrip_Esep.pdf) · [Word](https://github.com/iskazhalgasov-ops/AtlasTrip/blob/main/deliverables/AtlasTrip_Esep.docx)
 - [Үш адамға арналған қорғау нұсқаулығы — PDF](https://github.com/iskazhalgasov-ops/AtlasTrip/blob/main/deliverables/AtlasTrip_Qorgauga_daiyndyq.pdf) · [Word](https://github.com/iskazhalgasov-ops/AtlasTrip/blob/main/deliverables/AtlasTrip_Qorgauga_daiyndyq.docx)
@@ -67,7 +69,8 @@ v1–v4 хостталған API нұсқалары өшірілген. Жоба
 Толық кілтпен беттер 100 жазбадан жүктеледі. Барлық беттер дұрыс оқылған соң ғана Room жаңартылады.
 Сәтсіз жауап кэшті тазартпайды. Жаңарту бұрынғы анықтамалық жазбаларын жоймай, upsert жасайды.
 Сондықтан бұл нұсқа серверден алынып тасталған елдерді автоматты түрде жоюды іске асырмайды.
-Жеке кілтпен толық тізімді жүктеу нақты аккаунт кілті берілгенше тексерілмеген; беттеу логикасы жасанды жауаптармен тестіленеді.
+Жеке кілтпен тірі API және APK тексерілді: 3 бет, 100 + 100 + 54 = 254 жазба. Барлық жазба Room-да сақталды; бұрынғы 1 сапар мен 5 тармақ өзгермеді. Желісіз қайта ашқанда да 254 API жазбасы мен тізімдер сақталды. Тексеру дәлелдері `verification/live-*-summary.json` ішінде.
+ISO коды жоқ 4 жазба провайдердің тұрақты UUID мәнінен алынған `rest:UUID` кілтімен сақталады. ISO бар елдердің бұрынғы кілті өзгермейді. `offset/count/total/more`, null жазбалар және толық каталог тұтастығы тексеріледі; қолдау көрсетілмейтін sort параметрі жіберілмейді.
 
 ## Кодты түсіну
 
@@ -98,7 +101,7 @@ JUnit тесттері: кэшті сақтау, таймаут, байланы�
 MockWebServer арқылы Retrofit адресі, параметрлері және HTTP 401 қатесі тексеріледі.
 Құрылғы тесттері Room байланыстарын, дискіде сақталуын, экран ағынын және Activity қайта құрылуын тексереді.
 LeakCanary тек debug құрастырылымында бар. AppWatcher тексеруі нақты орындалған сценарийдің нәтижесін көрсетеді; барлық ықтимал жад ағуы жоқ екенін дәлелдемейді.
-Нақты орындалған тексерулердің нәтижелері тапсырмамен бірге берілген тексеру материалдарында көрсетілген.
+Соңғы жергілікті нәтиже: 27 JUnit және 7 Android тесті сәтті. 7 Android тестінің 5-еуі Room және 2-еуі UI. Нақты нәтижелер verification ішінде берілген.
 
 Сапар күні, еске салғыш, аккаунт, бұлттық синхрондау және визалық режимді анықтау осы нұсқаға кірмейді.
 1-тақырыпта фондық еске салғыш талап етілмегендіктен WorkManager қосылмады.
@@ -108,7 +111,7 @@ LeakCanary тек debug құрастырылымында бар. AppWatcher те
 
 Репозиторий: [iskazhalgasov-ops/AtlasTrip](https://github.com/iskazhalgasov-ops/AtlasTrip). Бастапқы қолжетімділік — Private; оқытушы мен командаға қолжетімділік жеке реттеледі.
 Үш қатысушы өз нақты өзгерістерін жеке аккаунтынан commit етеді. Бір сәтте жасалған жоба бірнеше апталық жұмыс тарихын алмастырмайды.
-Команда: Жалгасов Искандер (`iskazhalgasov-ops`), Шаныбай Малика (`malikashynybay-hash`), Даныбай Ділназ (`dd9272917`). Қорғауға ұсынылатын бөлу: Искандер — интерфейс пен күй, Малика — API және repository, Ділназ — Room және тесттер. Бұл бөлу бұрын атқарылған жеке жұмыс туралы мәлімдеме емес.
+Команда: Жалгасов Искандер (`iskazhalgasov-ops`), Шаныбай Малика (`malikashynybay-hash`), Даныбай Ділназ (`dd9272917`). Қорғауға ұсынылатын бөлу: Искандер — интерфейс пен күй, Малика — API және repository, Ділназ — Room және тесттер. Маликаның аккаунтынан API түзетуі мен регрессиялық тесттер, Ділназдың аккаунтынан үш Room тесті, Искандердің аккаунтынан UI өзгерісі жарияланды. Код ЖИ көмегімен дайындалған; бұл дербес бұрынғы жұмыс туралы мәлімдеме емес.
 CI конфигурациясы `.github/workflows/android.yml` ішінде.
 
 ## ЖИ қолданылғаны туралы

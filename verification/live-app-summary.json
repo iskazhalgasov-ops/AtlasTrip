@@ -1,0 +1,10 @@
+{
+  "status": "success",
+  "app_live_refresh": true,
+  "stored_countries": 254,
+  "api_countries": 254,
+  "kaz_source": "api",
+  "existing_trips_preserved": true,
+  "trip_count": 1,
+  "checklist_count": 5
+}

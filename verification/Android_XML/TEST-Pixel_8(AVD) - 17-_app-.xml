@@ -1,12 +1,15 @@
 <?xml version='1.0' encoding='UTF-8' ?>
-<testsuite name="kz.atlastrip.AppFlowTest" tests="4" failures="0" errors="0" skipped="0" time="41.407" timestamp="2026-12-22T11:08:24" hostname="localhost">
+<testsuite name="kz.atlastrip.AppFlowTest" tests="7" failures="0" errors="0" skipped="0" time="38.034" timestamp="2026-12-22T12:06:19" hostname="localhost">
   <properties>
     <property name="device" value="Pixel_8(AVD) - 17" />
     <property name="flavor" value="" />
     <property name="project" value=":app" />
   </properties>
-  <testcase name="offlineChecklistCanBeExtended" classname="kz.atlastrip.AppFlowTest" time="15.535" />
-  <testcase name="searchSaveChecklistAndRecreate" classname="kz.atlastrip.AppFlowTest" time="25.531" />
-  <testcase name="upsertKeepsTripAndChecklistAndDeleteCascades" classname="kz.atlastrip.DatabaseTest" time="0.034" />
-  <testcase name="diskDatabaseSurvivesReopen" classname="kz.atlastrip.DatabaseTest" time="0.058" />
+  <testcase name="offlineChecklistCanBeExtended" classname="kz.atlastrip.AppFlowTest" time="13.892" />
+  <testcase name="searchSaveChecklistAndRecreate" classname="kz.atlastrip.AppFlowTest" time="23.281" />
+  <testcase name="deletingOneTripKeepsAnotherTripsChecklist" classname="kz.atlastrip.DatabaseTest" time="0.005" />
+  <testcase name="upsertKeepsTripAndChecklistAndDeleteCascades" classname="kz.atlastrip.DatabaseTest" time="0.03" />
+  <testcase name="foreignKeysRejectOrphansWithoutChangingValidTrip" classname="kz.atlastrip.DatabaseTest" time="0.03" />
+  <testcase name="diskDatabaseSurvivesReopen" classname="kz.atlastrip.DatabaseTest" time="0.03" />
+  <testcase name="concurrentSaveCreatesOnlyOneInitialChecklist" classname="kz.atlastrip.DatabaseTest" time="0.031" />
 </testsuite>

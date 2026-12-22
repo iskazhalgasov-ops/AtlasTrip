@@ -4,6 +4,8 @@ Astana International University. 1-тақырып: елдер анықтамал
 
 ## Дайын материалдар
 
+- [Алдымен оқу](https://github.com/iskazhalgasov-ops/AtlasTrip/blob/main/deliverables/ALDYMEN_OQY.txt)
+- [Тимлид нұсқаулығы — PDF](https://github.com/iskazhalgasov-ops/AtlasTrip/blob/main/deliverables/AtlasTrip_Timlid_nusqaulygy.pdf) және [командаға дайын хабарламалар](https://github.com/iskazhalgasov-ops/AtlasTrip/blob/main/deliverables/Komandaga_habarlamalar.txt)
 - [APK орнату файлы](https://github.com/iskazhalgasov-ops/AtlasTrip/blob/main/deliverables/AtlasTrip.apk)
 - [Жоба есебі — PDF](https://github.com/iskazhalgasov-ops/AtlasTrip/blob/main/deliverables/AtlasTrip_Esep.pdf) · [Word](https://github.com/iskazhalgasov-ops/AtlasTrip/blob/main/deliverables/AtlasTrip_Esep.docx)
 - [Үш адамға арналған қорғау нұсқаулығы — PDF](https://github.com/iskazhalgasov-ops/AtlasTrip/blob/main/deliverables/AtlasTrip_Qorgauga_daiyndyq.pdf) · [Word](https://github.com/iskazhalgasov-ops/AtlasTrip/blob/main/deliverables/AtlasTrip_Qorgauga_daiyndyq.docx)

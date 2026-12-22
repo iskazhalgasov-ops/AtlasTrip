@@ -114,7 +114,8 @@ import java.util.Date
         item { Column(Modifier.fillMaxWidth().background(MaterialTheme.colorScheme.primaryContainer,RoundedCornerShape(24.dp)).padding(22.dp)) {
             Text(c.flag,fontSize=48.sp)
             Text(c.name,style=MaterialTheme.typography.headlineLarge,fontWeight=FontWeight.Bold)
-            Text("${c.englishName} · ${c.code}",style=MaterialTheme.typography.bodyLarge)
+            val identifier = if (c.code.startsWith("rest:")) "ISO коды жоқ" else c.code
+            Text("${c.englishName} · $identifier",style=MaterialTheme.typography.bodyLarge)
         } }
         item { Card(Modifier.fillMaxWidth()) { Column(Modifier.padding(18.dp),verticalArrangement=Arrangement.spacedBy(12.dp)) {
             Detail("Астана",c.capital); Detail("Валюта",c.currencies); Detail("Тілдер",c.languages)
